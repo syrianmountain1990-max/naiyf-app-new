@@ -1,7 +1,7 @@
-+{
-  "name": "دوام نايف",
-  "short_name": "دوام نايف",
-  "description": "تطبيق تسجيل الحضور والغياب والدوبال وحساب الراتب",
+{
+  "name": "معامل الشرق الأوسط",
+  "short_name": "معامل الشرق الأوسط",
+  "description": "نظام إدارة الدوام والرواتب - برمجة وتطوير م.م. نايف عرفات",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
